@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976975513493",
+    "project_id": "euchre-card-game",
+    "storage_bucket": "euchre-card-game.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976975513493:android:ebf7f6e6c7ab05e066189c",
+        "android_client_info": {
+          "package_name": "com.SparkTeckAgency.Euchre2D"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIwkZXLMyXHjj8YP48yCOTKhWd4Lkl9Hk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

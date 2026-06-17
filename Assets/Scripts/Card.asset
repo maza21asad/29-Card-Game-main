@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b010d08c5b69ba6449ed3e7b6546b53f, type: 3}
+  m_Name: Card
+  m_EditorClassIdentifier: 
+  totalCard: 40
+  heartCard: 2
+  allCardSprite:
+  - {fileID: 21300000, guid: 4a6b50daba77a7546a4d371838360c36, type: 3}
+  - {fileID: 21300000, guid: bc93ba44ad946274480908012703f919, type: 3}
+  - {fileID: 21300000, guid: 36e5a40ccb4d3254e8b0b0c64732c2f8, type: 3}
+  - {fileID: 21300000, guid: 592726dda578f5247a85f40580034381, type: 3}
+  - {fileID: 21300000, guid: 69735fc6cdd51bb4fb387956788884c0, type: 3}
+  - {fileID: 21300000, guid: 91e350a2cd699ef4fb970bfe4d94178a, type: 3}
+  - {fileID: 21300000, guid: b2d8cfeb46840fc49acb8bfe14b42c4e, type: 3}
+  - {fileID: 21300000, guid: 4b9bd33774e1a5c4882d7a09378a8957, type: 3}
+  - {fileID: 21300000, guid: 09a66cb732b6cb3439ea687fbd9da329, type: 3}
+  - {fileID: 21300000, guid: 6ffc189740794c9478179dbf11abb1f9, type: 3}
+  - {fileID: 21300000, guid: 270adc589e2efcb459ededdc2c5a5c2b, type: 3}
+  - {fileID: 21300000, guid: 44ad631e209dfda4abd745b0999fd9c2, type: 3}
+  - {fileID: 21300000, guid: 5d962f4fa2082e34b8a417e1f04b5d0a, type: 3}
+  - {fileID: 21300000, guid: 7a0d7b7cd0cd0284db91ec29d97e5a89, type: 3}
+  - {fileID: 21300000, guid: 1885526d6a0e90d42bb1e71caae42d60, type: 3}
+  - {fileID: 21300000, guid: 182ac4e3e27daea419e094af708eed3f, type: 3}
+  - {fileID: 21300000, guid: 87b0082589271984c965ee7733a561de, type: 3}
+  - {fileID: 21300000, guid: 547b666269275024180209b0fdcbe12e, type: 3}
+  - {fileID: 21300000, guid: af79bbeeb4ecf1d4498b5d03e4509496, type: 3}
+  - {fileID: 21300000, guid: 0e31fd128bfb1854cb93f6cc4284d457, type: 3}
+  - {fileID: 21300000, guid: ed441e904451ac546857e30e79f7dd2b, type: 3}
+  - {fileID: 21300000, guid: 7252b638628b9aa4c97f5805ab454a6f, type: 3}
+  - {fileID: 21300000, guid: d202b68f844cf0f47ae240a9fd339252, type: 3}
+  - {fileID: 21300000, guid: 7c700d404b0c51b45bfa710ae73f7413, type: 3}
+  - {fileID: 21300000, guid: 255652ff381369d438f6423c5aaf41f0, type: 3}
+  - {fileID: 21300000, guid: e11ed4f20a1656b4093a63e88eb61341, type: 3}
+  - {fileID: 21300000, guid: 43c43a8f699a81c439e4b90bdc5f387b, type: 3}
+  - {fileID: 21300000, guid: 154b73dcf0cb1fb439265ce5e7d69596, type: 3}
+  - {fileID: 21300000, guid: f75e4d7fe8a347f4cb03e6eaf2a3d9fe, type: 3}
+  - {fileID: 21300000, guid: e0ae3e3099c80c24189633deadfc612f, type: 3}
+  - {fileID: 21300000, guid: 6af4aec4f01f6d240a5747d78a9528bd, type: 3}
+  - {fileID: 21300000, guid: 142bcecd945988741ac7e13fad326c69, type: 3}
+  heartCardSprite:
+  - {fileID: 21300000, guid: 0b051d9c2882e7f429ad3dcddebaf3f9, type: 3}
+  - {fileID: 21300000, guid: c68289d9dec2b83488426ce5fbd6bbdb, type: 3}
+  - {fileID: 21300000, guid: 5667361999b4365418c52ce7969bf92a, type: 3}
+  - {fileID: 21300000, guid: 566e0307b796fa647ae1ad298f332f13, type: 3}
+  - {fileID: 21300000, guid: 4b0d48733d0729f4986a7d9c29a15c24, type: 3}
+  clubCardSprite:
+  - {fileID: 21300000, guid: 1253177528949be4eb6109ec5987104f, type: 3}
+  - {fileID: 21300000, guid: fcbf3df6f8568034aa0c85c58577afaa, type: 3}
+  - {fileID: 21300000, guid: 52d9b430f28d0de4a994682d641ede83, type: 3}
+  - {fileID: 21300000, guid: b35b1f9422c9bd44582d9e456fc7c3d8, type: 3}
+  - {fileID: 21300000, guid: 6d4d13494486f824b854cb4fc4fddef7, type: 3}
+  - {fileID: 21300000, guid: 544a5e19634860f408efb09f4d1abdef, type: 3}
+  spadeCardSprite:
+  - {fileID: 21300000, guid: 55826329a95562a449a81dd5c65d2339, type: 3}
+  - {fileID: 21300000, guid: 0059bea544cc41c429475b001f9e26d8, type: 3}
+  - {fileID: 21300000, guid: 041fad5d387bf5a4f880dc0202d93f38, type: 3}
+  - {fileID: 21300000, guid: 51cbbd282e5c7a848a7c7d06579646cc, type: 3}
+  - {fileID: 21300000, guid: 440a0bfee3523c94a9eb14d8c0593d4a, type: 3}
+  - {fileID: 21300000, guid: 871d0644758984b4da55b8aa71dcc886, type: 3}
